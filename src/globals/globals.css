@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:is([data-theme="dark"] *, [data-theme="dark"]));
+
+@theme {
+  --color-primary-dark: #1e40af;
+  --color-text-dark: #ffffff;
+  --color-background-dark: #0a0a0a;
+  --color-primary: #4d76ff;
+  --color-text: #040316;
+  --color-background: #fafaff;
+  /* Declare more colors here or modify these existing ones */
+}
+
+.some-text {
+  color: var(--color-text);
+  background-color: var(--color-background);
+}
+
+[data-theme="dark"] {
+  --color-text: var(--color-text-dark);
+  --color-background: var(--color-background-dark);
+}
